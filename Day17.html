@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chat UI</title>
+<style>
+body{
+font-family: Arial;
+background: #e5ddd5;
+margin:0;
+padding:20px;
+}
+/* Chat container */
+.chat{
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+/* Common message style */
+.msg{
+max-width: 250px;
+padding: 10px;
+border-radius: 10px;
+}
+/* Left message */
+.left{
+background: white;
+align-self: flex-start;
+}
+/* Right message */
+.right{
+background: #dcf8c6;
+align-self: flex-end;
+}
+</style>
+</head>
+<body>
+<h2>Chat</h2>
+<div class="chat">
+<div class="msg left">Hello bro!</div>
+<div class="msg right">Hi! How are you?</div>
+<div class="msg left">I'm learning CSS Flexbox 😎</div>
+<div class="msg right">Nice! Keep going 🔥</div>
+</div>
+</body>
+</html>

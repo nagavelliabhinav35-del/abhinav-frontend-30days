@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pro Landing Page</title>
+<style>
+body{
+margin:0;
+font-family: Arial;
+}
+/* Navbar */
+.navbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 40px;
+background: white;
+border-bottom: 1px solid #ddd;
+}
+.logo{
+font-weight: bold;
+font-size: 20px;
+}
+.links a{
+margin-left: 20px;
+text-decoration: none;
+color: black;
+}
+/* Hero Section */
+.hero{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 60px;
+background: linear-gradient(to right, #6a11cb, #2575fc);
+color: white;
+}
+
+.left{
+width: 50%;
+}
+
+.left h1{
+font-size: 45px;
+margin: 0;
+}
+
+.left p{
+margin: 20px 0;
+}
+
+.btn{
+padding: 12px 25px;
+background: orange;
+border: none;
+border-radius: 5px;
+color: white;
+}
+
+/* Image */
+.right img{
+width: 400px;
+border-radius: 10px;
+}
+
+/* Features */
+.features{
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 40px;
+background: #f4f4f4;
+}
+
+.card{
+background: white;
+padding: 20px;
+width: 200px;
+text-align: center;
+border-radius: 10px;
+}
+
+/* Footer */
+.footer{
+text-align: center;
+padding: 20px;
+background: #333;
+color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px){
+
+.hero{
+flex-direction: column;
+text-align: center;
+}
+
+.left, .right{
+width: 100%;
+}
+
+.right img{
+width: 90%;
+margin-top: 20px;
+}
+
+.features{
+flex-direction: column;
+align-items: center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+<div class="logo">SaaSX</div>
+<div class="links">
+<a href="#">Home</a>
+<a href="#">Features</a>
+<a href="#">Pricing</a>
+</div>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+
+<div class="left">
+<h1>Grow Your Business Faster 🚀</h1>
+<p>All-in-one platform to manage and scale your work.</p>
+<button class="btn">Start Free Trial</button>
+</div>
+
+<div class="right">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+</div>
+
+</div>
+
+<!-- Features -->
+<div class="features">
+
+<div class="card">
+<h3>Fast</h3>
+<p>Quick performance</p>
+</div>
+
+<div class="card">
+<h3>Secure</h3>
+<p>Data protection</p>
+</div>
+
+<div class="card">
+<h3>Easy</h3>
+<p>User friendly</p>
+</div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<p>© 2026 SaaSX</p>
+</div>
+
+</body>
+</html>

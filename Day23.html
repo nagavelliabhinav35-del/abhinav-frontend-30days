@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Advanced Hero</title>
+<style>
+body{
+margin:0;
+font-family: Arial;
+background: linear-gradient(to right, #667eea, #764ba2);
+color: white;
+}
+/* Hero */
+.hero{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 60px;
+}
+/* Left */
+.left{
+width: 50%;
+}
+.left h1{
+font-size: 50px;
+margin: 0;
+}
+.left p{
+margin: 20px 0;
+}
+/* Buttons */
+.btn{
+padding: 12px 25px;
+background: orange;
+border: none;
+border-radius: 5px;
+color: white;
+margin-right: 10px;
+}
+.btn2{
+padding: 12px 25px;
+background: transparent;
+border: 1px solid white;
+color: white;
+border-radius: 5px;
+}
+
+/* Stats */
+.stats{
+margin-top: 30px;
+display: flex;
+gap: 20px;
+}
+
+.stat{
+background: rgba(255,255,255,0.2);
+padding: 15px;
+border-radius: 10px;
+backdrop-filter: blur(10px);
+}
+
+/* Right Image */
+.right img{
+width: 400px;
+border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 600px){
+
+.hero{
+flex-direction: column;
+text-align: center;
+}
+
+.left, .right{
+width: 100%;
+}
+
+.right img{
+width: 90%;
+margin-top: 20px;
+}
+
+.stats{
+justify-content: center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<div class="left">
+<h1>AI Powered Platform 🚀</h1>
+<p>Boost your productivity with smart automation tools.</p>
+
+<button class="btn">Get Started</button>
+<button class="btn2">Live Demo</button>
+
+<div class="stats">
+<div class="stat">
+<h3>10K+</h3>
+<p>Users</p>
+</div>
+
+<div class="stat">
+<h3>500+</h3>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h3>99%</h3>
+<p>Success</p>
+</div>
+</div>
+
+</div>
+
+<div class="right">
+<img src="https://images.unsplash.com/photo-1551434678-e076c223a692">
+</div>
+
+</div>
+
+</body>
+</html>

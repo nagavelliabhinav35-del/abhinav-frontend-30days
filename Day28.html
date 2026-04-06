@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI SaaS Website</title>
+<style>
+body{
+margin:0;
+font-family: Arial;
+background:#0f172a;
+color:white;
+}
+/* Navbar */
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#020617;
+}
+.navbar a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+/* Hero */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px;
+background: linear-gradient(to right,#1e3a8a,#9333ea);
+}
+.hero-text{
+width:50%;
+}
+.hero-text h1{
+font-size:45px;
+}
+.hero img{
+width:400px;
+border-radius:10px;
+}
+
+/* About */
+.about{
+display:flex;
+gap:30px;
+padding:50px;
+align-items:center;
+}
+
+.about img{
+width:400px;
+border-radius:10px;
+}
+
+/* Stats */
+.stats{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:30px;
+}
+
+.stat{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+/* Features */
+.features{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+width:220px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+/* Pricing */
+.pricing{
+text-align:center;
+padding:50px;
+}
+
+.price-box{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.plan{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:200px;
+}
+
+/* Contact */
+.contact{
+text-align:center;
+padding:40px;
+}
+
+.contact input{
+padding:10px;
+margin:10px;
+}
+
+/* Footer */
+.footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+.hero, .about{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img, .about img{
+width:90%;
+}
+
+.stats, .features, .price-box{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+<div>AI Tool</div>
+<div>
+<a href="#">Home</a>
+<a href="#">Features</a>
+<a href="#">Pricing</a>
+</div>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+<div class="hero-text">
+<h1>Boost Productivity with AI 🚀</h1>
+<p>Smart tools to automate your work</p>
+</div>
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+</div>
+
+<!-- About -->
+<div class="about">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+<div>
+<h2>About Our Platform</h2>
+<p>We help teams automate tasks using AI-powered tools.</p>
+</div>
+</div>
+
+<!-- Stats -->
+<div class="stats">
+<div class="stat">10K+ Users</div>
+<div class="stat">500+ Teams</div>
+<div class="stat">99% Accuracy</div>
+</div>
+
+<!-- Features -->
+<div class="features">
+<div class="card">Automation</div>
+<div class="card">Analytics</div>
+<div class="card">Collaboration</div>
+</div>
+
+<!-- Pricing -->
+<div class="pricing">
+<h2>Pricing</h2>
+<div class="price-box">
+<div class="plan">$10 / mo</div>
+<div class="plan">$20 / mo</div>
+<div class="plan">$30 / mo</div>
+</div>
+</div>
+
+<!-- Contact -->
+<div class="contact">
+<h2>Contact</h2>
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<p>© 2026 AI Tool</p>
+</div>
+
+</body>
+</html>

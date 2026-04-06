@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Form</title>
+<style>
+body{
+margin:0;
+font-family: Arial;
+background: linear-gradient(to right, #667eea, #764ba2);
+}
+/* Container */
+.container{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+/* Form Box */
+.form-box{
+background: white;
+padding: 25px;
+border-radius: 10px;
+width: 320px;
+}
+/* Heading */
+.form-box h2{
+text-align: center;
+margin-bottom: 15px;
+}
+/* Inputs */
+.form-box input,
+.form-box select,
+.form-box textarea{
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+/* Button */
+.form-box button{
+width: 100%;
+padding: 10px;
+background: #667eea;
+color: white;
+border: none;
+border-radius: 5px;
+}
+/* Hover */
+.form-box button:hover{
+background: #5a67d8;
+cursor: pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="form-box">
+
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<select>
+<option>Select Service</option>
+<option>Web Development</option>
+<option>App Development</option>
+<option>SEO</option>
+</select>
+
+<textarea rows="4" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

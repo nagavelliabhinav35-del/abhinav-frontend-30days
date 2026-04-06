@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Modern Footer</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial;
+}
+
+/* Footer */
+.footer{
+background: #111;
+color: white;
+padding: 40px;
+}
+
+/* Container */
+.container{
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+
+/* Brand */
+.brand{
+width: 250px;
+}
+
+.brand h2{
+margin: 0;
+}
+
+.brand p{
+color: gray;
+}
+
+/* Links */
+.links{
+display: flex;
+gap: 40px;
+}
+
+.col h3{
+margin-bottom: 10px;
+}
+
+.col a{
+display: block;
+color: gray;
+text-decoration: none;
+margin: 5px 0;
+}
+
+.col a:hover{
+color: white;
+}
+
+/* Newsletter */
+.newsletter{
+margin-top: 20px;
+}
+
+.newsletter input{
+padding: 8px;
+border: none;
+border-radius: 5px;
+}
+
+.newsletter button{
+padding: 8px 12px;
+border: none;
+background: orange;
+color: white;
+border-radius: 5px;
+}
+
+/* Social */
+.social{
+margin-top: 10px;
+}
+
+.social span{
+margin-right: 10px;
+font-size: 20px;
+}
+
+/* Bottom */
+.bottom{
+text-align: center;
+margin-top: 20px;
+border-top: 1px solid #444;
+padding-top: 10px;
+color: gray;
+}
+
+/* Responsive */
+@media (max-width: 600px){
+
+.container{
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+
+.links{
+flex-direction: column;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="footer">
+
+<div class="container">
+
+<!-- Brand -->
+<div class="brand">
+<h2>StartUpX</h2>
+<p>Building modern solutions for your business growth.</p>
+
+<div class="social">
+<span>🌐</span>
+<span>📘</span>
+<span>🐦</span>
+</div>
+</div>
+
+<!-- Links -->
+<div class="links">
+
+<div class="col">
+<h3>Company</h3>
+<a href="#">About</a>
+<a href="#">Careers</a>
+<a href="#">Blog</a>
+</div>
+
+<div class="col">
+<h3>Services</h3>
+<a href="#">Web Development</a>
+<a href="#">App Development</a>
+<a href="#">SEO</a>
+</div>
+
+<div class="col">
+<h3>Support</h3>
+<a href="#">Help Center</a>
+<a href="#">Contact</a>
+<a href="#">Privacy Policy</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- Newsletter -->
+<div class="newsletter" style="text-align:center;">
+<input type="email" placeholder="Enter your email">
+<button>Subscribe</button>
+</div>
+
+<!-- Bottom -->
+<div class="bottom">
+<p>© 2026 StartUpX. All rights reserved.</p>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services Section</title>
+<style>
+body{
+margin:0;
+font-family: Arial;
+background: #f4f4f4;
+}
+/* Section */
+.services{
+text-align: center;
+padding: 50px;
+}
+/* Title */
+.services h2{
+margin-bottom: 30px;
+}
+/* Container */
+.container{
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+/* Card */
+.card{
+background: white;
+padding: 20px;
+width: 200px;
+border-radius: 10px;
+transition: 0.3s;
+}
+/* Icon */
+.icon{
+font-size: 40px;
+}
+/* Hover */
+.card:hover{
+transform: translateY(-10px);
+background: #007bff;
+color: white;
+}
+/* Responsive */
+@media (max-width: 600px){
+.container{
+flex-direction: column;
+align-items: center;
+}
+}
+</style>
+</head>
+<body>
+<div class="services">
+<h2>Our Services</h2>
+<div class="container">
+<div class="card">
+<div class="icon">💻</div>
+<h3>Web Development</h3>
+<p>Build responsive websites</p>
+</div>
+<div class="card">
+<div class="icon">📱</div>
+<h3>App Development</h3>
+<p>Create mobile apps</p>
+</div>
+<div class="card">
+<div class="icon">📈</div>
+<h3>SEO</h3>
+<p>Improve rankings</p>
+</div>
+</div>
+</div>
+</body>
+</html>

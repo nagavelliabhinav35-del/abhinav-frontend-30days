@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Abhinav Portfolio</title>
+<style>
+body{
+margin:0;
+font-family: Arial;
+background: linear-gradient(to right,#0f172a,#1e293b);
+color:white;
+}
+/* Navbar */
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background: rgba(0,0,0,0.5);
+position:sticky;
+top:0;
+}
+.navbar a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+/* Hero */
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+.hero h1{
+font-size:50px;
+margin:0;
+}
+.hero p{
+margin:15px 0;
+color:#ccc;
+}
+
+.btn{
+padding:12px 25px;
+background:#f59e0b;
+border:none;
+border-radius:5px;
+color:white;
+}
+
+/* Section */
+section{
+padding:50px;
+text-align:center;
+}
+
+/* About */
+.about img{
+width:150px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+/* Skills */
+.skills{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skill{
+background: rgba(255,255,255,0.1);
+padding:15px;
+border-radius:10px;
+}
+
+/* Projects */
+.projects{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background: rgba(255,255,255,0.1);
+padding:20px;
+width:220px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform: translateY(-10px);
+background:#f59e0b;
+}
+
+/* Contact */
+.contact input{
+padding:10px;
+margin:10px;
+border:none;
+border-radius:5px;
+}
+
+/* Footer */
+.footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+.skills, .projects{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+<div>Abhinav Chary</div>
+<div>
+<a href="#">About</a>
+<a href="#">Skills</a>
+<a href="#">Projects</a>
+<a href="#">Contact</a>
+</div>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+<h1>Hi, I'm Abhinav 🚀</h1>
+<p>Aspiring Frontend Developer building modern websites</p>
+<button class="btn">View My Work</button>
+</div>
+
+<!-- About -->
+<section class="about">
+<img src=https://media.licdn.com/dms/image/v2/D5622AQGqQ1CnY6xeUg/feedshare-shrink_1280/B56ZylZJgBGoAo-/0/1772301359332?e=1776902400&v=beta&t=njazm7SUPv07ZQSRbXd1JaD-QPkyhJ7Ui6xLKNn7rnA>
+<h2>About Me</h2>
+<p>I am passionate about web development and creating responsive websites using HTML and CSS.</p>
+</section>
+
+<!-- Skills -->
+<section>
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Responsive Design</div>
+<div class="skill">UI Design</div>
+</div>
+</section>
+
+<!-- Projects -->
+<section>
+<h2>Projects</h2>
+<div class="projects">
+<div class="card">Landing Page</div>
+<div class="card">AI Website</div>
+<div class="card">Responsive Website</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+<h2>Contact Me</h2>
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+</section>
+
+<!-- Footer -->
+<div class="footer">
+<p>© 2026 Abhinav</p>
+</div>
+
+</body>
+</html>
